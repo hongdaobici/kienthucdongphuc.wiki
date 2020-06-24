@@ -1,4 +1,4 @@
-Một loại vải đang được sử dụng phổ biến trong may mặc hiện nay là chất liệu thun tixi. Nếu bạn chưa biết nhiều về loại vải này, hãy đọc ngay bài viết chia sẻ dưới đây của chúng tôi nhé!
+Một loại vải đang được sử dụng phổ biến trong may mặc hiện nay là [chất liệu vải thun tixi](https://github.com/hongdaobici/kienthucdongphuc/wiki/T%C3%ACm-Hi%E1%BB%83u-Chi-Ti%E1%BA%BFt-V%E1%BB%81-Ch%E1%BA%A5t-Li%E1%BB%87u-V%E1%BA%A3i-Thun-Tixi). Nếu bạn chưa biết nhiều về loại vải này, hãy đọc ngay bài viết chia sẻ dưới đây của chúng tôi nhé!
 
 ## Vải Thun Tixi Là Gì?
 ✔ Một câu hỏi được khá nhiều người thắc mắc và mong muốn tìm lời giải đáp: Vải thun tixi là gì?
