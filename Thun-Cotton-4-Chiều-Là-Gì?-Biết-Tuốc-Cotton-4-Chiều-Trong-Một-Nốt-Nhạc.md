@@ -1,4 +1,4 @@
-Vải thun cotton 4 chiều là mặt hàng vải thun cao cấp được sản xuất trên dây chuyền dệt vải công nghệ cao tạo sản phẩm có chất lượng, độ bền. Cùng cập nhật chi tiết về chất liệu vải này thông qua những nội dung chia sẻ dưới đây bạn nhé!
+[Vải thun cotton 4 chiều](https://github.com/hongdaobici/kienthucdongphuc/wiki/Thun-Cotton-4-Chi%E1%BB%81u-L%C3%A0-G%C3%AC%3F-Bi%E1%BA%BFt-Tu%E1%BB%91c-Cotton-4-Chi%E1%BB%81u-Trong-M%E1%BB%99t-N%E1%BB%91t-Nh%E1%BA%A1c) là mặt hàng vải thun cao cấp được sản xuất trên dây chuyền dệt vải công nghệ cao tạo sản phẩm có chất lượng, độ bền. Cùng cập nhật chi tiết về chất liệu vải này thông qua những nội dung chia sẻ dưới đây bạn nhé!
 
 ## Cotton 4 Chiều Là Gì?
 ✔ Trong may mặc nói chung là ngành công nghiệp thời trang nói riêng có rất nhiều các loại vải được sử dụng và trở nên rất quen thuộc với mọi người như: vải cotton (100%, 65/35, 35/65..), vải kaki, vải cá sấu... Nhưng nếu đánh giá chất liệu được yêu thích và phổ biến nhất có lẽ cotton 4 chiều xứng danh hạng nhất.
