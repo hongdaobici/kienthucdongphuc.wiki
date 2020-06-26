@@ -1,6 +1,6 @@
-Hiện nay có bao nhiêu loại mực in áo thun đồng phục? Ưu và nhược điểm của mỗi loại như thế nào? Do đó hãy cùng tìm hiểu qua bài viết dưới đây để có những lựa chọn phù hợp, đúng đắn nhất nhé!
+Hiện nay [có bao nhiêu loại mực in áo thun đồng phục](https://github.com/hongdaobici/kienthucdongphuc/wiki/C%C3%B3-Bao-Nhi%C3%AAu-Lo%E1%BA%A1i-M%E1%BB%B1c-In-%C3%81o-Thun-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c)? Ưu và nhược điểm của mỗi loại như thế nào? Do đó hãy cùng tìm hiểu qua bài viết dưới đây để có những lựa chọn phù hợp, đúng đắn nhất nhé!
 
-Các Loại Mực In Áo Thun Đồng Phục Phổ Biến Hiện Nay
+## Các Loại Mực In Áo Thun Đồng Phục Phổ Biến Hiện Nay
 ✔ Trong in ấn may mặc hiện nay có 5 loại mực in áo thun thông dụng nhất như:
 
 * Mực in gốc nước
