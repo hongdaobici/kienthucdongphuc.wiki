@@ -1,4 +1,4 @@
-Bạn đang có nhu cầu và muốn biết thêm kiến thức về keo chụp bản dùng trong in lụa. Vậy hãy cùng mình đọc ngay những thông tin chia sẻ dưới đây nhé!
+Bạn đang có nhu cầu và muốn biết thêm kiến thức về [keo chụp bản](https://github.com/hongdaobici/kienthucdongphuc/wiki/T%E1%BA%A5t-T%E1%BA%A7n-T%E1%BA%ADt-V%E1%BB%81-Keo-Ch%E1%BB%A5p-B%E1%BA%A3n-In-L%E1%BB%A5a-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt) dùng trong in lụa. Vậy hãy cùng mình đọc ngay những thông tin chia sẻ dưới đây nhé!
 
 ## Keo Chụp Bản Là Gì?
 ✔ Keo chụp bản hay còn được biết đến với cái tên là keo cảm quang - loại hóa chất lỏng sệt sử dụng trong ngành in lụa. Loại keo đặc trưng này được dùng tạo bản in, trước công đoạn chụp bản, in ấn người thợ đều phải quét một lớp keo lên bản in trước mới có thể tiếp tục in được.
