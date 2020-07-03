@@ -1,4 +1,4 @@
-Áo polo là món đồ mà hầu hết mọi người đều sở hữu trong tủ đồ. Vậy lí do nào khiến cho kiểu áo này lại được lòng mọi người đến vậy? Cùng tìm hiểu ngay bạn nhé!
+[Áo polo](https://github.com/hongdaobici/kienthucdongphuc/wiki/T%C3%ACm-Hi%E1%BB%83u-Chi-Ti%E1%BA%BFt-V%E1%BB%81-Ki%E1%BB%83u-%C3%81o-Polo) là món đồ mà hầu hết mọi người đều sở hữu trong tủ đồ. Vậy lí do nào khiến cho kiểu áo này lại được lòng mọi người đến vậy? Cùng tìm hiểu ngay bạn nhé!
 
 ## Áo Polo Là Gì
 Áo polo là loại áo có cổ hay cụ thể hơn là kiểu áo cổ gập với một tên gọi khác là áo phông polo. Áo thun polo được may bằng chất liệu vải thun co giãn, sở hữu khả năng thấm hút mồ hôi tốt, đem đến cho người mặc sự thoải mái, dễ chịu và thông thoáng.
