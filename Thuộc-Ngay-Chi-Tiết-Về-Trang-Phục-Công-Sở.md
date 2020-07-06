@@ -1,4 +1,4 @@
-Quy định về trang phục công sở giúp nhân viên dễ dàng hơn trong việc ăn mặc khi đi làm. Cùng đọc ngay những quy định được tổng hợp dưới đây để có thông tin hữu ích cho mình bạn nhé!
+[Quy định về trang phục công sở](https://github.com/hongdaobici/kienthucdongphuc/wiki/Thu%E1%BB%99c-Ngay-Chi-Ti%E1%BA%BFt-V%E1%BB%81-Trang-Ph%E1%BB%A5c-C%C3%B4ng-S%E1%BB%9F) giúp nhân viên dễ dàng hơn trong việc ăn mặc khi đi làm. Cùng đọc ngay những quy định được tổng hợp dưới đây để có thông tin hữu ích cho mình bạn nhé!
 
 ## Quy Định Về Trang Phục Công Sở Của Các Doanh Nghiệp Hiện Nay
 Nói đến Quy định về trang phục công sở, mỗi công ty doanh nghiệp sẽ áp dụng những quy định riêng biệt, dưới đây là một số quy định mà bạn có thể biết:
