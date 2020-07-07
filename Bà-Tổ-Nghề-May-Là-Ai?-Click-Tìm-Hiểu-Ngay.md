@@ -1,4 +1,4 @@
-iỗ tổ nghề may ngày càng trở thành thông lệ và là một cách hàng xử văn hóa của bộ phận người lao động đối với truyền thống uống nước nhớ nguồn của dân tộc chúng ta. Vậy bạn có biết Bà Tổ nghề may là ai?? Cùng đọc ngay những nội dung chia sẻ dưới đây để có thông tin hữu ích cho mình bạn nhé!
+Giỗ tổ nghề may ngày càng trở thành thông lệ và là một cách hàng xử văn hóa của bộ phận người lao động đối với truyền thống uống nước nhớ nguồn của dân tộc chúng ta. Vậy bạn có biết [Bà Tổ nghề may là ai??](https://github.com/hongdaobici/kienthucdongphuc/wiki/B%C3%A0-T%E1%BB%95-Ngh%E1%BB%81-May-L%C3%A0-Ai%3F-Click-T%C3%ACm-Hi%E1%BB%83u-Ngay)?? Cùng đọc ngay những nội dung chia sẻ dưới đây để có thông tin hữu ích cho mình bạn nhé!
 
 ## Ngày Giỗ Tổ Nghề May
 Vào ngày 12 tháng 12 hằng năm, những người thợ may hay người kinh doanh trong lĩnh vực may mặc thường thành kính sắm lễ Giỗ tổ nghề may để cung kính tưởng nhớ các vị tiền bối có công lưu truyền thủ nghệ.
