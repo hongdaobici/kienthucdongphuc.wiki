@@ -1,4 +1,4 @@
-Chất liệu vải kaki được biết đến là dòng sản phẩm được ưu chuộng trong ngành công nghiệp may mặc bởi độ bền chắc của nó. Vậy nguồn gốc vải kaki là gì? Cùng tìm hiểu chi tiết về loại vải này để có thêm kiến thức hữu ích cho mình bạn nhé!
+[Chất liệu vải kaki](https://github.com/hongdaobici/kienthucdongphuc/wiki/Ch%E1%BA%A5t-Li%E1%BB%87u-V%E1%BA%A3i-Kaki-V%C3%A0-Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt) được biết đến là dòng sản phẩm được ưu chuộng trong ngành công nghiệp may mặc bởi độ bền chắc của nó. Vậy nguồn gốc vải kaki là gì? Cùng tìm hiểu chi tiết về loại vải này để có thêm kiến thức hữu ích cho mình bạn nhé!
 
 ## Vải Kaki Là Gì?
 Vải kaki là chất liệu vải được dệt từ 100% cotton hoặc sợi pha cotton kết hợp sợi tổng hợp. Vải kaki có mình vải khá dài và cứng cáp. Với thành phần cotton trong sợi vải được dệt chắc chắn mang đến cảm giác mát mẻ, thoáng mát và tiện dụng cho người mặc.
