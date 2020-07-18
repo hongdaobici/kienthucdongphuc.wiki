@@ -1,4 +1,4 @@
-Bạn đang tìm kiếm chất liệu vải chất lượng để may áo bóng đá? Vậy còn chần chừ gì nữa mà không tham khảo ngay những loại vải áo bóng đá được ưa chuộng bậc nhất được chia sẻ dưới đây chứ!
+Bạn đang tìm kiếm chất liệu vải chất lượng để may áo bóng đá? Vậy còn chần chừ gì nữa mà không tham khảo ngay những loại [vải áo bóng đá](https://github.com/hongdaobici/kienthucdongphuc/wiki/M%C3%A1ch-B%E1%BA%A1n-C%C3%A1c-Lo%E1%BA%A1i-V%E1%BA%A3i-%C3%81o-B%C3%B3ng-%C4%90%C3%A1-%C4%90%C6%B0%E1%BB%A3c-%C6%AFa-Chu%E1%BB%99ng-Nh%E1%BA%A5t) được ưa chuộng bậc nhất được chia sẻ dưới đây chứ!
 
 ## Tạo Sao Cần Biết Về Chất Liệu Vải Áo Bóng Đá?
 Muốn mua được những bộ quần áo bóng đá đẹp, rẻ và đúng với nhu cầu của mình, bạn cần phải biết về những chất liệu vải thường được dùng để may áo bóng đá.
